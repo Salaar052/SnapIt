@@ -8,6 +8,12 @@ node_modules/
 *.zip
 .DS_Store
 
+# Local Worker curl / Phase 1 test artifacts
+worker/test.png
+worker/fetched-ai.png
+worker/phase1-key.txt
+worker/phase1-url.txt
+
 # Local credentials and keys (never commit)
 *.pem
 *.key
