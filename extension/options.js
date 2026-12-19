@@ -2,6 +2,9 @@
  * Options page: persist Worker URL, API key, quality, and max dimension.
  */
 
+/** Production Worker (recommended); users override via storage after Save. */
+const RECOMMENDED_ENDPOINT = "https://snapit.salaardev.workers.dev";
+
 const DEFAULTS = {
   endpoint: "",
   apiKey: "",
@@ -47,7 +50,7 @@ testButton.addEventListener("click", async () => {
 
 async function restore() {
   const stored = await chrome.storage.local.get(DEFAULTS);
-  endpointInput.value = stored.endpoint || "";
+  endpointInput.value = stored.endpoint || RECOMMENDED_ENDPOINT;
   apiKeyInput.value = stored.apiKey || "";
   qualityInput.value = stored.quality ?? DEFAULTS.quality;
   maxDimensionInput.value = stored.maxDimension ?? DEFAULTS.maxDimension;

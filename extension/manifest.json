@@ -31,7 +31,8 @@
   "commands": {
     "capture-region": {
       "suggested_key": {
-        "default": "Alt+Shift+S"
+        "default": "Ctrl+Shift+Q",
+        "mac": "MacCtrl+Shift+Q"
       },
       "description": "Capture a region and copy a temporary image URL"
     },

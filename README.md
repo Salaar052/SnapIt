@@ -112,7 +112,7 @@ The options page requires an `https` Worker URL.
 
 Suggested defaults:
 
-- Region capture: `Alt+Shift+S`
+- Region capture: `Ctrl+Shift+Q` (macOS suggested: `Control+Shift+Q` via `MacCtrl+Shift+Q` in the manifest)
 - Full visible tab: `Alt+Shift+F`
 
 To view or change them:

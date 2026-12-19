@@ -84,8 +84,11 @@
     <main>
       <h1>Temp Screenshot URL</h1>
       <p class="lead">
-        Point the extension at your Cloudflare Worker. The API key stays in
-        local extension storage.
+        Point the extension at your Cloudflare Worker. Recommended production
+        URL:
+        <strong>https://snapit.salaardev.workers.dev</strong>
+        (images expire after 30 minutes). The API key stays in local extension
+        storage only.
       </p>
 
       <form id="form">
@@ -94,7 +97,7 @@
           id="endpoint"
           name="endpoint"
           type="url"
-          placeholder="https://screenshot-host.example.workers.dev"
+          placeholder="https://snapit.salaardev.workers.dev"
           autocomplete="off"
           required
         />
