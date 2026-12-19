@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+.dev.vars
+!.dev.vars.example
+.env
+.env.*
+!.env.example
+*.zip
+.DS_Store
+
+# Local credentials and keys (never commit)
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json

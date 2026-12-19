@@ -1,0 +1,21 @@
+name = "screenshot-host"
+main = "index.js"
+compatibility_date = "2026-12-16"
+
+# R2 bucket that stores temporary screenshots.
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "screenshot-host"
+
+# Sweep expired objects every 5 minutes.
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+TTL_MINUTES = "30"
+MAX_UPLOAD_MB = "10"
+# Optional. When unset, public URLs use the request origin.
+# PUBLIC_BASE_URL = "https://img.example.com"
+
+# Secret (do not put the value here):
+#   wrangler secret put API_KEY

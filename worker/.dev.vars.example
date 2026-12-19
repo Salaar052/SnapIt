@@ -1,0 +1,2 @@
+# Copy to `.dev.vars` for local `wrangler dev` only. Do not commit `.dev.vars`.
+API_KEY=replace-with-local-dev-key
